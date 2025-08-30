@@ -1,0 +1,9 @@
+Variables
+data types (number, string, Boolean, function, array, undefined)
+operators(+, >, % ...)
+if else (conditional)
+while loop
+scope
+debugger
+functions
+

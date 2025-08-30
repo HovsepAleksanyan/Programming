@@ -1,0 +1,10 @@
+Uremn Meschian-i varjutyunner-y bac ktoxnam kesic or hascnem minchevv nor tari basic-y prcnim u sksem DOM-y
+et videonery uremn
+https://youtu.be/ZmUp5kYtktI?si=iJl4867ODeP17j9P
+
+
+es videoic minchev spread operator-i videon en
+
+sorvelunnery sorvim heto nor kancnim varjutyunnerin. en * ov varjutyuny lav djvar e shaty doric nervaynaca erkar kteve
+
+u bac em toxe recursive strigify-y

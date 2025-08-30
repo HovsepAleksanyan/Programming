@@ -1,0 +1,5 @@
+document.createElement("");
+
+canvas (
+    context.drawImage(img, x, y, width, height)
+)

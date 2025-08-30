@@ -1,0 +1,42 @@
+const canvas = document.querySelector("canvas");
+const context = canvas.getContext("2d");
+
+const data = {
+    x: 10,
+    y: 10,
+    width: 50,
+    height: 50,
+    fillStyle: "blue",
+    speed: 2, // Speed in pixels per frame
+    keys: {} // Object to track key states
+};
+
+function update() {
+    if (data.keys["ArrowUp"]) data.y -= data.speed; // Move up
+    if (data.keys["ArrowDown"]) data.y += data.speed; // Move down
+    if (data.keys["ArrowLeft"]) data.x -= data.speed; // Move left
+    if (data.keys["ArrowRight"]) data.x += data.speed; // Move right
+}
+
+function draw() {
+    context.clearRect(0, 0, canvas.width, canvas.height);
+    context.fillStyle = data.fillStyle;
+    context.fillRect(data.x, data.y, data.width, data.height);
+}
+
+function loop() {
+    requestAnimationFrame(loop);
+    update();
+    draw();
+}
+
+loop();
+
+// Event listeners for keydown and keyup to track which keys are pressed
+document.addEventListener("keydown", (evt) => {
+    data.keys[evt.key] = true; // Mark the key as pressed
+});
+
+document.addEventListener("keyup", (evt) => {
+    data.keys[evt.key] = false; // Mark the key as released
+});

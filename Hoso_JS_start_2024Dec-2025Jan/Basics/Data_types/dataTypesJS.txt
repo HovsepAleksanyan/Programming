@@ -1,0 +1,17 @@
+There are 8 data types in total in js
+7 of them are 'Primitive' and 1 'non-primitive'. Array falls under Object
+
+7 Primitives are..
+
+1. String - "Hellow World!";
+2. Number - 19;
+3. Bigint - 123456789n
+4. Boolean - true / false
+5. Undefined
+6. Null
+7. Symbol
+
+1 Non-primitive is..
+
+8. Object - {name: 'Hovsep', surname: 'Aleksanyan'};
+   9) Array - ['Hoso', 19, true, undefined];

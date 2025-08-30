@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Attributes</title>
+
+    <style>
+        dt,
+        dd {
+            padding: 3px;
+            font-size: 18px;
+        }
+
+        dt {
+            font-weight: 600;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div>
+        <h2>List of All &ltform&gt Attributes</h2>
+
+        <dl>
+            <dt>accept-charset
+            <dd>Specifies the character encodings used for form submission</dd>
+            </dt>
+            <dt>action
+            <dd>Specifies where to send the form-data when a form is submitted</dd>
+            </dt>
+            <dt>autocomplete
+            <dd>Specifies whether a form should have autocomplete on or off</dd>
+            </dt>
+            <dt>enctype
+            <dd>Specifies how the form-data should be encoded when submitting it to the server (only for method="post")
+            </dd>
+            </dt>
+            <dt>method
+            <dd>Specifies the HTTP method to use when sending form-data</dd>
+            </dt>
+            <dt>name
+            <dd>Specifies the name of the form</dd>
+            </dt>
+            <dt>novalidate
+            <dd>Specifies that the form should not be validated when submitted</dd>
+            </dt>
+            <dt>rel
+            <dd>pecifies the relationship between a linked resource and the current document</dd>
+            </dt>
+            <dt>target
+            <dd>Specifies where to display the response that is received after submitting the form</dd>
+            </dt>
+        </dl>
+    </div>
+
+    <hr />
+
+    <form action="" target="_blank" method="get" autocomplete="on" novalidate>
+        <input type="text" name="name" placeholder="name" />
+        <input type="text" name="surname" placeholder="surname" />
+        <input type="submit" />
+    </form>
+
+</body>
+
+</html>

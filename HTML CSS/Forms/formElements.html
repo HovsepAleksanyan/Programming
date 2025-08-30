@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form elemets</title>
+</head>
+
+<body>
+
+    <form action="" method="get" autocomplete="on" style="width: 13%;">
+        <div style="display: flex; justify-content: space-between;">
+            <label for="name">Name:</label>
+            <input type="text" name="name" id="name" />
+        </div>
+        <div style="display: flex; justify-content: space-between; ">
+            <label for="surname">Surname:</label>
+            <input type="text" name="surName" id="surname" />
+        </div>
+        <input type="submit" />
+    </form>
+
+    <hr />
+
+    <div>
+        <h2>The &ltselect&gt element</h2>
+
+        <form>
+            <label for="sbox">Select a few cars &nbsp
+                <select name="car" id="sbox" size="3" multiple>
+                    <option value="Audi">Audi</option>
+                    <option value="BMW">BMW</option>
+                    <option value="Porsche" selected>Porsche</option>
+                    <option value="Mercedes">Mercedes</option>
+                    <option value="Cadillac">Cadillac</option>
+                    <option value="Toyota">Toyota</option>
+                    <option value="Honda">Honda</option>
+                </select>
+            </label>
+            <input type="submit" />
+        </form>
+        <br>
+        <form>
+            <label for="sbox">Select a car &nbsp
+                <select name="car" id="sbox">
+                    <option value="Audi">Audi</option>
+                    <option value="BMW">BMW</option>
+                    <option value="Porsche">Porsche</option>
+                    <option value="Mercedes" selected>Mercedes</option>
+                    <option value="Cadillac">Cadillac</option>
+                    <option value="Toyota">Toyota</option>
+                    <option value="Honda">Honda</option>
+                </select>
+            </label>
+            <input type="submit" />
+        </form>
+    </div>
+
+    <hr />
+
+    <div>
+        <h2>The &lttextarea&gt element</h2>
+        <form>
+            <label for="msg">Write a message</label>
+            <br>
+            <textarea name="message" id="msg" cols="25" rows="10"></textarea>
+            <br>
+            <input type="submit" />
+        </form>
+    </div>
+
+    <hr />
+
+    <div>
+        <h2>The &ltbutton&gt element</h2>
+        <form> 
+            <button type="button" onclick="{alert('You have clicked the button!')}">Click</button>
+        </form>
+    </div>
+
+    <hr />
+
+    <div>
+        <h2>The &ltfieldset&gt and &ltlegend&gt Elements</h2>
+
+        <form>
+            <fieldset style="padding: 30px 10px;">
+                <legend>Information:</legend>
+                <div style="width: 14%;">
+                    <div style="display: flex; justify-content: space-between; margin: 5px 0;">
+                        <label for="name">Name:</label>
+                        <input type="text" name="name" id="name" />
+                    </div>
+                    <div style="display: flex; justify-content: space-between; margin: 5px 0;">
+                        <label for="surname">Surname:</label>
+                        <input type="text" name="surName" id="surname" />
+                    </div>
+                    <input type="submit" />
+                </div>
+            </fieldset>
+        </form>
+    </div>
+
+</body>
+
+</html>

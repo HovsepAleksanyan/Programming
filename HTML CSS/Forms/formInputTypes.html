@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Input types</title>
+
+    <style>
+        li {
+            font-size: 20px;
+            margin-top: 7px;
+        }
+
+        span {
+            background-color: rgb(207, 237, 255);
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <div class="pl">
+        <h2>HTML input types</h2>
+
+        <ul>
+            <li><span>&ltinput type="button" /&gt</span></li>
+            <li><span>&ltinput type="checkbox" /&gt</span></li>
+            <li><span>&ltinput type="color" /&gt</span></li>
+            <li><span>&ltinput type="date" /&gt</span></li>
+            <li><span>&ltinput type="datetime-local" /&gt</span></li>
+            <li><span>&ltinput type="email" /&gt</span></li>
+            <li><span>&ltinput type="file" /&gt</span></li>
+            <li><span>&ltinput type="hidden" /&gt</span></li>
+            <li><span>&ltinput type="image" /&gt</span></li>
+            <li><span>&ltinput type="month" /&gt</span></li>
+            <li><span>&ltinput type="number" /&gt</span></li>
+            <li><span>&ltinput type="password" /&gt</span></li>
+            <li><span>&ltinput type="radio" /&gt</span></li>
+            <li><span>&ltinput type="range" /&gt</span></li>
+            <li><span>&ltinput type="reset" /&gt</span></li>
+            <li><span>&ltinput type="search" /&gt</span></li>
+            <li><span>&ltinput type="submit" /&gt</span></li>
+            <li><span>&ltinput type="tel" /&gt</span></li>
+            <li><span>&ltinput type="text" /&gt</span></li>
+            <li><span>&ltinput type="time" /&gt</span></li>
+            <li><span>&ltinput type="url" /&gt</span></li>
+            <li><span>&ltinput type="week" /&gt</span></li>
+        </ul>
+    </div>
+
+    <hr />
+
+    <!-- Text -->
+
+    <div>
+        <h2>Input Type Text</h2>
+
+        <form style="width: 14%;" autocomplete="off">
+            <label for="name" style=" display: flex; justify-content: space-between; margin: 5px 0;">Name:
+                <input type="text" name="name" id="name" />
+            </label>
+
+            <label for="surName" style=" display: flex; justify-content: space-between; margin: 5px 0;">Surname:
+                <input type="text" name="surname" id="surName" />
+            </label>
+
+            <input type="submit" />
+        </form>
+    </div>
+
+    <hr />
+
+    <!-- Password -->
+
+    <div>
+        <h2>Input Type Password</h2>
+
+        <form style="width: 14%;" autocomplete="off">
+            <label for="userName" style=" display: flex; justify-content: space-between; margin: 5px 0;">Username:
+                <input type="text" name="username" id="userName" />
+            </label>
+
+            <label for="psw" style=" display: flex; justify-content: space-between; margin: 5px 0;">Password:
+                <input type="password" name="password" id="psw" />
+            </label>
+
+            <input type="submit" />
+        </form>
+    </div>
+
+    <hr />
+
+    <!-- Submit -->
+
+    <div>
+        <h2>Input Type Submit</h2>
+
+        <form style="width: 14%;" autocomplete="off">
+            <input type="text" name="userRespond" id="rsp" />
+            <input type="submit" />
+        </form>
+    </div>
+
+    <hr />
+
+    <!-- Reset -->
+
+    <div>
+        <h2>Input Type Reset</h2>
+
+        <form style="width: 14%;" autocomplete="off">
+            <label for="userName" style=" display: flex; justify-content: space-between; margin: 5px 0;">Username:
+                <input type="text" name="username" id="userName" />
+            </label>
+
+            <label for="psw" style=" display: flex; justify-content: space-between; margin: 5px 0;">Password:
+                <input type="password" name="password" id="psw" />
+            </label>
+
+            <input type="submit" />
+            <input type="reset" style="font-weight: bold;" />
+        </form>
+    </div>
+
+    <hr />
+
+    <!-- Radio -->
+
+    <div>
+        <h2>Input Type Radio</h2>
+
+        <form autocomplete="off">
+            <input type="radio" name="car" id="mercedes" />
+            <label for="mercedes">Mercedes</label>
+            <br />
+            <input type="radio" name="car" id="porshce" />
+            <label for="porshce">Porshce</label>
+            <br />
+            <input type="radio" name="car" id="audi" />
+            <label for="audi">Audi</label>
+            <br />
+            <input type="radio" name="car" id="lambo" />
+            <label for="lambo">Lamborghini</label>
+        </form>
+    </div>
+
+    <hr />
+
+    <!-- Checkbox -->
+
+    <div>
+        <h2>Input Type Checkbox</h2>
+
+        <form autocomplete="off">
+            <input type="checkbox" name="php" id="php" />
+            <label for="php">PHP</label>
+            <br />
+            <input type="checkbox" name="java" id="java" />
+            <label for="java">Java</label>
+            <br />
+            <input type="checkbox" name="csh" id="csh" />
+            <label for="csh">C#</label>
+            <br />
+            <input type="submit" />
+        </form>
+    </div>
+
+    <hr />
+
+    <!-- Button -->
+
+    <div>
+        <h2>Input Type Button</h2>
+
+        <form autocomplete="off">
+            <input type="button" value="just a button" />
+        </form>
+    </div>
+
+    <hr />
+
+    <!-- Button -->
+
+    <div>
+        <h2>Input Type Color</h2>
+
+        <form>
+            <label for="fc">Choose color:</label>
+            <input type="color" name="favcolor" id="fc" />
+            <br />
+            <input type="submit" />
+        </form>
+    </div>
+
+    <hr />
+
+    <!-- Date -->
+    <div>
+        <h2>Input Type Date</h2>
+        <form>
+            <label for="bday">Your birthday:</label>
+            <input type="date" name="bday" id="bday" min="2005-09-15" max="2010-04-23" />
+            <br />
+            <input type="submit" />
+        </form>
+    </div>
+
+    <hr />
+
+    <!-- Datetime Local -->
+    <div>
+        <h2>Input Type Datetime-Local</h2>
+        <form>
+            <label for="bday">When was the thing:</label>
+            <input type="datetime-local" name="thed" id="bday" />
+            <br />
+            <input type="submit" />
+        </form>
+    </div>
+
+    <hr />
+
+    <!-- Email -->
+    <div>
+        <h2>Input Type Email</h2>
+        <form>
+            <label for="email">Your Email:</label>
+            <input type="email" name="email" id="email" />
+            <br />
+            <input type="submit" />
+        </form>
+    </div>
+
+    <hr />
+
+    <!-- Image -->
+    <!--  defines an image as a submit button -->
+    <div>
+        <h2>Input Type Image</h2>
+        <form style="width: 14%;" autocomplete="off">
+            <label for="userName" style=" display: flex; justify-content: space-between; margin: 5px 0;">Username:
+                <input type="text" name="username" id="userName" />
+            </label>
+
+            <label for="psw" style=" display: flex; justify-content: space-between; margin: 5px 0;">Password:
+                <input type="password" name="password" id="psw" />
+            </label>
+
+            <input type="image" src="../tol.jpg" width="50" />
+        </form>
+        <p><b>Note:</b> The input type="image" sends the X and Y coordinates of the click that activated the image
+            button.</p>
+    </div>
+
+    <hr />
+
+    <!-- File -->
+    <div>
+        <h2>Input Type File</h2>
+        <form>
+            <label for="myfile">Select a file:</label>
+            <input type="file" id="myfile" name="myfile">
+        </form>
+    </div>
+
+    <hr />
+
+    <!-- Hidden -->
+    <div>
+        <h2>Input Type Hidden</h2>
+
+        <form autocomplete="off" style="width: 14%;">
+            <label for="name" style=" display: flex; justify-content: space-between; margin: 5px 0;">Name:
+                <input type="text" name="name" id="name" />
+            </label>
+
+            <label for="surName" style=" display: flex; justify-content: space-between; margin: 5px 0;">Surname:
+                <input type="text" name="surname" id="surName" />
+            </label>
+            <input type="hidden" name="hidden" value="ThisIisTheHiddenInputDataBroo" />
+
+            <input type="submit" />
+        </form>
+    </div>
+    <!-- A hidden field lets web developers include data that cannot be seen or modified by users when a form is submitted.
+
+A hidden field often stores what database record that needs to be updated when the form is submitted.
+
+Note: While the value is not displayed to the user in the page's content, it is visible (and can be edited) using any browser's developer tools or "View Source" functionality. Do not use hidden inputs as a form of security! -->
+
+    <hr />
+
+    <!-- Month -->
+    <div>
+        <h2>Input Type Month</h2>
+
+        <form>
+            <label for="bdaymonth">Birthday (month and year):</label>
+            <input type="month" id="bdaymonth" name="bdaymonth">
+            <br>
+            <input type="submit" />
+        </form>
+    </div>
+
+    <hr />
+
+    <!-- Number -->
+    <div>
+        <h2>Input Type Number</h2>
+
+        <form>
+            <label for="theNum">Vobshm tivy kntres u restrictions(SAHMANAPAKUMNER) krnas dnes ap jan</label>
+            <br>
+            <input type="NUMBER" id="theNum" name="nmb">
+            <br>
+            <input type="submit" />
+        </form>
+    </div>
+
+    <hr />
+
+    <!-- Range -->
+    <div>
+        <h2>Input Type Range</h2>
+
+        <form method="get">
+            <label for="vol">Volume (between 0 and 50):</label>
+            <input type="range" id="vol" name="vol" min="0" max="50">
+            <input type="submit" value="Submit">
+        </form>
+    </div>
+
+    <hr />
+
+    <!-- Search -->
+    <!-- Behaves like a regular text field -->
+
+    <div>
+        <h2>Input Type Search</h2>
+
+        <form>
+            <label for="sb">Search:</label>
+            <input type="search" name="searching" id="sb" />
+            <input type="submit">
+        </form>
+    </div>
+
+    <hr />
+
+    <!-- Tel -->
+
+    <div>
+        <h2>Input Type Telephone</h2>
+
+        <form>
+            <label for="sb">Telephone:</label>
+            <input type="tel" name="tel" id="sb" pattern="[0-5]{1} [5-9]{2}" />
+            <input type="submit">
+        </form>
+    </div>
+
+    <hr />
+
+    <!-- Time -->
+
+    <div>
+        <h2>Input Type Time</h2>
+
+        <form>
+            <label for="appt">Select a time:</label>
+            <input type="time" id="appt" name="appt">
+            <input type="submit" value="Submit">
+        </form>
+    </div>
+
+    <hr />
+
+    <!-- URL -->
+
+    <div>
+        <h2>Input Type Url</h2>
+
+        <form>
+            <label for="homepage">Add your homepage:</label>
+            <input type="url" id="homepage" name="homepage">
+            <input type="submit" value="Submit">
+        </form>
+    </div>
+
+    <hr />
+
+    <!-- Week -->
+
+    <div>
+        <h2>Input Type Week</h2>
+
+        <form action="/action_page.php">
+            <label for="week">Select a week:</label>
+            <input type="week" id="week" name="week">
+            <input type="submit" value="Submit">
+        </form>
+    </div>
+
+
+</body>
+
+</html>

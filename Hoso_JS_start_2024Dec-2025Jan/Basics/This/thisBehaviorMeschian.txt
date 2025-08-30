@@ -1,0 +1,20 @@
+   function func(a) {
+        alert(this);
+        alert(a);
+    }
+
+    const obj = {
+      func: func
+    };
+
+    // obj.func(5); // this = obj
+
+    // func(5); // this = window/undefined
+
+    // func.apply(obj, [5]); // this = obj
+    //  func.call(obj, 5);      // this = obj
+
+    // const boundFunc = func.bind(obj);
+    //  boundFunc(5);
+
+    // new func(5); // this = {}

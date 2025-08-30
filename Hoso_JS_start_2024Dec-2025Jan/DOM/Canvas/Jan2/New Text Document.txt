@@ -1,0 +1,4 @@
+adding Delta in data for slight move 
+when pressing an arrow, the Delta(1) adds to x/y every 
+update function executing. 
+update function is in requestanimatioonframe loop and calls avery time when data changes?/

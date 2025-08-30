@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Array methods</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <div class="methods">
+        <table>
+            <thead>
+                <tr>
+                    <th>Method</th>
+                    <th>Description</th>
+                    <th>Arguments</th>
+                </tr>
+            </thead>
+            <tbody>
+                <!-- <tr><td colspan="3" style="background-color: black;"></td></tr>
+                <tr>
+                    <th colspan="3"> Iteration & Transformation (Core Functional Methods)</th>
+                </tr> -->
+                <tr>
+                    <td>forEach(callbackFn, thisArg)</td>
+                    <td>
+                        Executes provided callback function once for each array element
+                    </td>
+                    <td>
+                        callbackFn(item, index, array) <br>
+                        gets 3 arguments <i>item</i> is the current element for which the function is running and the
+                        <i>index</i> is that item's index. <br>
+                        The 3rd argument <i>array</i> is the current array you running for the function.
+                        It is good if you need access to the array's other elements.
+                    </td>
+                </tr>
+                <tr>
+                    <td>map(callbackFn)</td>
+                    <td>
+                        Creates a new array populated with the results of calling a provided function on every
+                        element in the calling array.
+                    </td>
+                    <td>
+                        callbackFn(item, index, array) <br>
+                        gets 3 arguments <i>item</i> is the current element for which the function is running and the
+                        <i>index</i> is that item's index. <br>
+                        The 3rd argument <i>array</i> is the current array you running for the function.
+                        It is good if you need access to the array's other elements.
+                    </td>
+                </tr>
+                <tr>
+                    <td>filter(callbackFn)</td>
+                    <td>
+                        Creates a new array filled with elements which pass a test provided a function.
+                        The new array is populated with 'filtered' elements which 'passed' the test
+                    </td>
+                    <td>
+                        callbackFn(item, index, array) <br>
+                        gets 3 arguments <i>item</i> is the current element for which the function is running and the
+                        <i>index</i> is that item's index. <br>
+                        The 3rd argument <i>array</i> is the current array you running for the function.
+                        It is good if you need access to the array's other elements.
+                    </td>
+                </tr>
+                <tr>
+                    <td>reduce(callbackFn, initialVal)</td>
+                    <td>
+                        It runs a "reducer" callback function over all elements in the array,
+                        in ascending-index order, and accumulates them into a single value. <br>
+                        Every time, the return value of callbackFn is passed into callbackFn again on next invocation as
+                        accumulator. <br>
+                        The final value of accumulator
+                        (which is the value returned from callbackFn on the final iteration of the array)
+                        becomes the return value of reduce().
+                    </td>
+                    <td>
+                        callbackFn(accumulator, item, index, array) <br>
+                        gets 4 arguments <i>accumulator and item</i> are required.
+                        <i>accumulator</i> is the value that is returned. For first time use it gets tha value of the
+                        <i>initialVal.</i>
+                        But if <i>initialVal</i> is not specified, <i>accumulator</i> gets the first value of the array
+                        and <i>item</i> is the second.
+                        <i>item</i> is the current array value for what is running the callback function. <br>
+                        The 4th argument <i>array</i> is the current array you running for the function.
+                        It is good if you need access to the array's other elements.
+                    </td>
+                </tr>
+                <tr>
+                    <td>unshift(element(s))</td>
+                    <td>
+                        Adds new elements to the beginning of an array and returns the new length of the array.
+                    </td>
+                    <td>
+                        If multiple elements are passed as parameters,
+                        they're inserted in chunk at the beginning of the object,
+                        in the exact same order they were passed as parameters.
+                        Hence, calling unshift() with n arguments once,
+                        or calling it n times with 1 argument (with a loop, for example),
+                        don't yield the same results.
+                    </td>
+                </tr>
+                <tr>
+                    <td>shift()</td>
+                    <td>
+                        Removes the first element of an array and returns that value.
+                    </td>
+                    <td>
+                        There is no argument to be passed, beacuse the method deletes only the first item.
+                    </td>
+                </tr>
+                <tr>
+                    <td>push(element(s))</td>
+                    <td>
+                        Adds new elements to the end of an array and returns the new length of the array.
+                    </td>
+                    <td>
+
+                    </td>
+                </tr>
+                <tr>
+                    <td>pop()</td>
+                    <td>
+                        Removes the last element of an array and returns that value.
+                    </td>
+                    <td>
+
+                    </td>
+                </tr>
+                <tr>
+                    <td>concat(array(s))</td>
+                    <td>
+                        The concat method creates a new array.
+                        The array will first be populated by the elements in the object on
+                        which it is called. Then, for each argument,
+                        its value will be concatenated into the Array
+                    </td>
+                    <td>
+
+                    </td>
+                </tr>
+                <tr>
+                    <td>find(callBackFn)</td>
+                    <td>
+                        find() method exeutes a 'test' function for each element and
+                        if callback function returns a truty value,
+                        find() returns the value of array that passes the 'text'
+                    </td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td>findIndex(callBackFn)</td>
+                    <td>
+                        findIndex() method exeutes a 'test' function for each element and
+                        if callback function returns a truty value,
+                        findIndex() returns the index of the value of array that passes the 'text'</td>
+                    <td></td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,35 @@
+p {
+    font-size: 20px;
+}
+.title {
+    background-color: rgb(154, 216, 240);
+    border-left: 15px solid rgb(37, 169, 221);
+    border-right: 15px solid rgb(37, 169, 221);
+    padding: 5px;
+    text-align: center;
+    font-family: monospace;
+    box-shadow: 0 -3px 5px 0 rgba(0, 0, 0, 0.407);
+    /* box-sizing: border-box; */
+}
+
+.note {
+    font-size: 20px;
+    background-color: rgba(134, 225, 173, 0.52);
+    padding: 5px;
+}
+
+.note p, h3 {
+    margin: 3px 0; 
+}
+
+table, tr, th, td {
+    border: 1px solid black;
+    border-collapse: collapse;
+    padding: 1px;
+    text-align: left;
+}
+.note table, th, td {
+    text-align: center;
+} .note table {
+    width: 40%;
+}

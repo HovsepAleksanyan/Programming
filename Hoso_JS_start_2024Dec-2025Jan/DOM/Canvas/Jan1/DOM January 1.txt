@@ -1,0 +1,29 @@
+DOM January 1
+
+document (getElementById, querySelector),
+canvas (
+
+	canvas.getContext("2d"),
+	context.fillRect(x, y, width, heigth),
+	context.fillStyle = "color",
+	
+	context.strokeRect(x, y, width, height),
+	context.strokeStyle = "color",
+	context.lineWidth = 1
+
+	*context.clearRect(0, 0, canvas.width,canvas.height),
+
+	requestAnimationFrame(function) -> 
+	browser checks DOM 60 times in 1 second and
+  	if there is a change compared to the 'old'
+	version of DOM browser renders DOM again (60 FPS),
+	so with this function we say that before rendering
+	execute this function.
+	But we need to write it in a recursive function so
+	it does every time before rendering, otherwise it
+	does only first time and continues rendering without
+	running that function.
+	
+	)
+	 
+	

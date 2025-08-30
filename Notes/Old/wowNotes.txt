@@ -1,0 +1,78 @@
+THIS FILE IS FROM QUIZ APP I WROTE IN APRIL 2025
+
+Today is 4/14/2025 - Im starting quizz app in order to learn/remember js concepts and continue going deep into programming skills.
+I will write my any kind of notes here
+
+
+# Accessing objects
+.Dot Notation - we use it when key is static (obj.key)
+.Bracket Notation - we use it when key is dynamic or nonvalid identifier (obj[key])
+---
+const key = "name";
+
+obj[key] => the 'key' here is a variable which has the value name, so we will get the name of obj
+obj.key => the 'key' here is value (is not variable), so we're trying to acces to 'key' not 'name'(or any value the key var has)
+
+/If we use dot we are accessing to the exact key we write, 
+/but if we use Brackets then we're acessing to the key what value has the key  
+---
+
+
+# Adding event listenners 
+Adding event listenner is like giving instructions to the browser.
+If we give the instructions to listen to an element but it doesin't exist in DOM yet, nothing will happen.
+
+We need to add event listenner after updating the DOM.
+Even if we update and rerender the same elements with same id's we need to add lisntenner right after it,
+because under the hood the old elements that we were listenning to not the same and they are gone already. 
+
+{
+    added comments
+    structured game data and functions
+    removed restart function because it was the same as start function
+}
+
+
+# Truthy & Falsy values
+    Falsy values are {
+        0, "", null, undefined, NaN
+    }
+    All other values are Truthy  
+---
+|| works like this
+If at the left side the value is truthy, it returns that value.
+If at the left side the value is Falsy, it returns the value at the ride side
+
+&& works the opposite
+If at the left side the value is falsy, it returns the left side value.
+If at the left side the value is Truthy, it returns the right side value.
+
+&& is guard operator 
+---
+
+
+#
+if we write () right after defining function, it will defite and run immediately
+function a() {...}();
+
+
+#
+In my code I don't need to remove correctAns and wrongAns classes, because I rerender the html elements not just changing their innertext
+The same with the timer
+
+
+#
+Had a problem rendering seconds
+Called starttimer but untill it got rendered it already was -1 and fof a while the timer was empty
+/solved
+just put seconds in drawfunction when rendering questions also renders seconds
+
+
+##
+Was thinking that I am going too slow and noticed that today is 5/14/2025.
+One month ago I started the quiz app, changed the ffinal logic during but anyways, it's too slow.
+But here is one thing 
+//It's better than I didn't start one month ago.
+//Maybe I could do all this in one week, but I KEEP doing it 
+//I just need to speed up little by little till I be like a ROCKET.
+##

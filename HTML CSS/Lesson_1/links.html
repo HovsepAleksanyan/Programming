@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Links</title>
+    <link rel="icon" type="image/x-icon" href="../fantan.jpg">
+</head>
+
+<!-- w3schools code for link colors -->
+<style>
+    a:link {
+        color: green;
+        background-color: transparent;
+        text-decoration: none;
+    }
+
+    a:visited {
+        color: pink;
+        background-color: transparent;
+        text-decoration: none;
+    }
+
+    a:hover {
+        color: red;
+        background-color: transparent;
+        text-decoration: underline;
+    }
+
+    a:active {
+        color: yellow;
+        background-color: transparent;
+        text-decoration: underline;
+    }
+</style>
+
+<body>
+
+    <!-- Html link href and target attributes -->
+    <a href="https://www.youtube.com" target="_blank">Go to youtube</a>
+
+    <!-- 
+    _self - Default. Opens the document in the same window/tab as it was clicked
+    _blank - Opens the document in a new window or tab
+    _parent - Opens the document in the parent frame
+    _top - Opens the document in the full body of the window
+     -->
+
+    <hr />
+
+    <!-- Absolute and Relative urls -->
+    <div style="border: 1px black solid; width: 30%;">
+        <h3 style="margin: 1px;">About types of URL</h3>
+        <p>
+            <span><b>Absolute URL - </b> Links to an external image that is hosted on another website. Example:
+                src="https://www.w3schools.com/images/img_girl.jpg".</span>
+        </p>
+        <p>
+            <span><b>Relative URL - </b> Links to an image that is hosted within the website. Here, the URL does not
+                include the domain name. If the URL begins without a slash, it will be relative to the current page.
+                Example: src="img_girl.jpg". If the URL begins with a slash, it will be relative to the domain. Example:
+                src="/images/img_girl.jpg".</span>
+        </p>
+    </div>
+
+    <hr />
+
+
+    <!-- Image as link -->
+    <a href="https://www.w3schools.com" target="_blank">
+        <img src="../chains.jpg" alt="Karusel" width="10%" />
+    </a>
+
+    <hr />
+
+
+    <!-- link to a mail -->
+    <a href="mailto:hovsepaleksanyan01@gmail.com">This is my email</a>
+
+    <hr />
+
+
+    <!-- Button as a link -->
+
+    <button onclick="document.location='attributes.html'">Go to another lesson</button>
+
+
+    <!-- Bookmarks -->
+
+    <!-- Vobshm ynik or id-ov kertas elementim mot -->
+
+</body>
+
+</html>

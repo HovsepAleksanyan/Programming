@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Block elements</title>
+
+    <style>
+        .title>p,
+        h2 {
+            margin: 5px;
+        }
+
+        .title {
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+
+<body>
+    <div>
+        <div class="title">
+            <h2>1. address</h2>
+            <p>The address tag defines the contact information for the author/owner of a document or an article.</p>
+        </div>
+        <address>
+            Written by <a href="mailto:webmaster@example.com">Jon Doe</a>.<br>
+            Visit us at:<br>
+            Example.com<br>
+            Box 564, Disneyland<br>
+            USA
+        </address>
+    </div>
+
+    <hr />
+
+    <div>
+        <div class="title">
+            <h2>2. article</h2>
+            <p>The article tag specifies independent, self-contained content.</p>
+        </div>
+        <!-- An article should make sense on its own and it should be possible to distribute it independently from the rest of the site. -->
+        <article>
+            <h3>Google Chrome</h3>
+            <p>Google Chrome is a web browser developed by Google, released in 2008. Chrome is the world's most popular
+                web browser today!</p>
+        </article>
+    </div>
+</body>
+
+</html>

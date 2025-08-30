@@ -1,0 +1,5 @@
+must understand good Responsive site
+must good know the file paths 
+know good about class, id
+The most important things in html are Forms 
+and also learn block and inline elements

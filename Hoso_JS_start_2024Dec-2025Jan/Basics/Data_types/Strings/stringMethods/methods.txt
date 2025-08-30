@@ -1,0 +1,65 @@
+*String-i bolor methodnery veradarcnum en nor arjeq ayl voch te poxum tbyal stringy (array-i nman che sik ap jan)
+
+toUpperCase() - poxum e mecatari
+
+toLowerCase() - poxum e poqratari
+
+
+substring(startIdx, endIdx) - vercnum e indexnerov yntrvac konkret masy stringi mej
+startIndex-y vercnum e bayc endIndex-y che / vercnum e start-ic sksav minchev end ynkac characternery
+
+
+split(sep) - kveradarcne array vori andamnery kexnin string-i split exac masery
+split eneluc kgrenq 'seoerator' vorov or kjarde stringy, aysinqn ete grenq 'a' array-i andamnery kexnin sax a-rtic araj u heto ynkac characternery*(bayc a-ery chen exni vorderv iranc vra menq kcalenq/jardenq stringy)
+vobshm inchxor erkatic truben cales hatuk maseri vra u en mnacacy kdarnan array-i andam isk calvas masy tpes kmna inqy el goyutyun chuni
+
+
+replaceAll(search, replaceText) - search-i mej gracy inchqan handpav stringi mej sax kpoxarine repkaceText-ov
+replace() - nuyn logikan e prosty kpoxarine menak arajin hadnipacy vocj te sax
+
+
+search("") - veradarcnum e search exnox text-i arajin character-i indexy
+
+
+at(index) - veradarcnum e tvyal indexi vra gtnvox character-y
+charAt(index) - nuynn e bayc vorosh tarberutyamb
+*at() - aveli taza e, krnas ogtagorces ham stringi ham arrayi het, 
+        tuyl kuda gres bacasakan arjeqov index(- verjic kskse hashvel),
+        ete chi gtni et indexov element veradarcnum e 'undefined'
+*charAt() - hin e, ogtagorcviky menak stingneri het, bacasakan index chi vercne,
+            ete index-y goyutyun vhuni stringi mej kveradarcne datark string "" 
+
+
+concat(str, str1) - parzapes textery kmiacne irar. nuynn e inch or prosty + dnes
+
+
+includes(searchString, position) - stugum e the stringi mej ka mer tvac substring-y
+searchString-y case sensetive e u chi krna exni regEx
+position-y index-n e voric or kskse pntrel (default 0 e)
+
+
+indexOf(searchString, position) - veradarcnum e arajin handipac searchString-i indexy
+ete chi gtni searchStringy kveradarcne -1
+is ete position-y 0ic poqr e kashxati vorpes yani 0 e positiony
+lanstIndexOf(searchString, position) - veradarcnum e verjin handipac searchString-i indexy // verjic khashve
+nuyn logikan indexOf() - i kashxati prosty tars koxmic
+
+
+startsWith(searchString, startPosition) - veradarcnum e true/false ardyoq stringy sksvum e tvyal textov
+startPosition-y ayn ketn e vortex spasum enq gtnel searchStringy. default arjeqy 0 e
+endsWith(searchString, endPosition) - veradarcnum e true/false ardyoq stringy verjanum e tvyal textov
+searchString-y case sensetive e u chi karox linel regEx
+endPosition-y havasar e searchString-i verjin character-i index + 1 (Default string.length)  
+
+
+
+// need to learn
+match(), matchAll()
+padStart(), padEnd()
+repeat()
+slice()
+toString()
+trim(), trimStart(), trimEnd()
+valueOf()
+localeCompare()
+normalize()

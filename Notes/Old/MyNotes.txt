@@ -1,0 +1,49 @@
+THIS FILE IS FROM JS START FROM 2024 END AND 2025 BEGINNING
+
+foo() - calling
+foo - referring
+
+array methodner kan 2rd argument kvercnen te inch exni this-y
+
+
+////
+type convertion - we change ty type of a value
+type coertion - js does that hidden from us
+(+ is coertion -, *, / are opposite coertions, the change values to number when they are in strings)
+
+
+////
+=== is strict equality operator (does not perform type coertion)
+== is loose operator and does type coertion
+
+
+////
+function declaration is the usual we declare [function name(){}]
+it is hoisted
+function expression is when we declare without name and store in var.
+it is not hoisted
+
+
+////
+var is hoisted but only the declaration.
+If we use the variable before the declaration the value will be undefined.
+But
+let and const are not histed. 
+If we use before declaration we get an error
+
+
+//
+arrays and objects are data structures
+
+//
+we can't reassingn array but can mutate
+
+
+////
+falsy values are
+.false
+.0
+.""
+.undefined
+.null
+.NaN
